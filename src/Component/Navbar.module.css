@@ -1,0 +1,49 @@
+.container{
+    height: 100%;
+    width: 100%;
+    background-color: aquamarine;
+    display: flex;
+    justify-content:space-between;
+    
+    
+
+}
+
+
+.logo{
+   margin-left: 50px;
+   font-size: large;
+}
+
+.text {
+   
+    display: flex;
+}
+
+.Link {
+   
+    margin-right: 20px;
+    text-decoration: none;
+    color: inherit;
+}
+
+.Link1 > h1{
+   
+    margin-right: 20px;
+    text-decoration: none;
+    color: inherit;
+}
+
+.Link2 > h1{
+   
+    margin-right: 20px;
+    text-decoration: none;
+    color: inherit;
+}
+
+.Link3 > h1{
+   
+    margin-right: 20px;
+    text-decoration: none;
+    color: inherit;
+}
